@@ -1,7 +1,7 @@
 # Immersion and theme
-I wanted to choose textures for this map that would evoke the mystical and ominous theme I was going for.
+My goal with the lighting was to have the map feel like it was lit by moonlight. I wanted the upper portions of the map to be well lit while the lower sections of the map would be darker and more torch-lit because the moonlight wouldn't reach all the way down there.
 
-The dark brick textures give a sense of a medieval temple while the runes and symbols on the walls give that mystical feeling. I used a skybox to have a moon everpresent in the sky to push home the theme of the ominous and looming moon.
+I tried adding a gradient of light from the top to the bottom of the map to show this. the bottom of the map ended up being very dark so I added torches to light the lower or covered areas.
 
 # Guidance and orientation 
-I tried to create a pattern language with my textures so I could communicate ideas to players. I used the rune texture to mainly mark open doorways or as a guide to lead players along the wall. I used the vertically stacked heads to also show where the doorways are. Finally, I used a different brick texture for the outer walls of the map and the temple was to help orientate players on where they were in relation to the main fighting areas.
+I tried to place torches near walkways or stairs/ramps. The use of having the more well-lit areas on top of the map guides the players upwards where I put some high contested areas.
